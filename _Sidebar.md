@@ -1,2 +1,3 @@
-### [프로그래머의 길, 멘토에게 묻다.](https://github.com/fkdl0048/BookReview/issues/2)
+### [프로그래머의 길, 멘토에게 묻다.](https://github.com/fkdl0048/BookReview/issues?q=is%3Aissue+is%3Aclosed+milestone%3AApprenticeshipPatterns+)
 ### [좋은 코드, 나쁜 코드](https://github.com/fkdl0048/BookReview/issues?q=is%3Aissue+is%3Aclose+milestone%3A%22GoodCodeBadCode%22)
+### [실리콘 밸리의 팀장](https://github.com/fkdl0048/BookReview/issues?q=is%3Aissue+is%3Aclose+milestone%3A%22%EC%8B%A4%EB%A6%AC%EC%BD%98%EB%B0%B8%EB%A6%AC%EC%9D%98+%ED%8C%80%EC%9E%A5%EB%93%A4%22+)
